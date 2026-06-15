@@ -1,0 +1,616 @@
+order_id,customer_name,age,gender,region,category,quantity,unit_price,order_date,rating
+1470,Morgan Miller,55.0,Female,North, Toys ,1,497.8,2025-03-01,4.0
+1593,Riley Brown,35.0,Female, North , Toys ,4,438.49,2025-05-16,5.0
+1266,Avery Johnson,23.0,Female,EAST, Furniture ,4,344.18,2025-02-05,
+1085,Casey Smith,,Female,South,Clothing,5,265.6,2025-09-03,3.0
+1110,Morgan Lee,62.0,Female,North, Clothing ,5,56.55,2025-08-13,5.0
+1413,Avery Johnson,52.0,Female,North,CLOTHING,4,64.13,2025-02-01,2.0
+1487,Morgan Garcia,,Female,WEST, Clothing ,2,170.51,2025-10-15,5.0
+1532,Sam Rodriguez,65.0,Female,east,Electronics,5,250.8,25/03/2025,3.0
+1213,Riley Williams,31.0,Male,North, Clothing ,4,195.42,2025-07-31,4.0
+1415,Quinn Smith,21.0,Male,NORTH, Grocery ,2,120.2,2025-03-27,3.0
+1437,Jordan Johnson,26.0,Male,west,CLOTHING,4,391.83,26/10/2025,5.0
+1394,Alex Rodriguez,18.0,Male,East, Electronics ,2,462.03,2025-07-22,5.0
+1142,Cameron Garcia,25.0,Male,west,Grocery,2,35.01,2025-01-06,1.0
+1002,Cameron Garcia,42.0,Male,east,furniture,4,69.72,2025-10-30,4.0
+1469,Sam Johnson,45.0,Male,west,Grocery,4,329.22,2025-07-07,5.0
+1109,Jordan Johnson,39.0,Male, South ,TOYS,3,82.36,2025-08-10,3.0
+1471,Cameron Jones,57.0,Male, South ,CLOTHING,1,12.82,2025-01-06,4.0
+1056,Taylor Martinez,22.0,Female, South ,Grocery,3,429.15,2025-11-10,1.0
+1552,Quinn Johnson,64.0,Female,East,GROCERY,3,,2025-10-27,5.0
+1081,Skyler Davis,56.0,Male,East, Grocery ,4,393.44,2025-11-24,
+1504,Reese Miller,200.0,Female, East ,CLOTHING,1,377.96,2025-07-21,4.0
+1200,Taylor Brown,33.0,Male, South , Clothing ,1,366.1,2025-03-04,4.0
+1147,Skyler Brown,62.0,Male,west,Furniture,3,134.64,2025-07-16,1.0
+1226,Skyler Walker,60.0,Male,EAST,FURNITURE,5,,2025-09-17,
+1371,Reese Martinez,22.0,Male,east,Toys,3,225.89,2025-12-28,2.0
+1183,Jordan Miller,36.0,Male,SOUTH,furniture,1,172.82,2025-03-03,4.0
+1336,Skyler Davis,19.0,Female,north,CLOTHING,5,478.7,2025-03-10,3.0
+1532,Sam Rodriguez,65.0,Female,east,Electronics,5,250.8,2025-03-25,3.0
+1408,Drew Lee,48.0,Female, South ,furniture,4,468.85,2025-08-26,5.0
+1232,Drew Garcia,27.0,Male,east,Clothing,2,191.48,2025-08-19,3.0
+1156,Cameron Rodriguez,43.0,Male,north, Toys ,2,263.38,2025-08-11,3.0
+1069,Avery Smith,67.0,Male,north,Electronics,3,167.26,2025-02-24,3.0
+1385,Jordan Jones,51.0,Female, West ,FURNITURE,5,408.79,2025-03-31,3.0
+1131,Reese Williams,41.0,Male, West ,CLOTHING,4,172.81,2025-01-26,3.0
+1456,Drew Williams,,Female,north,Toys,2,347.92,2025-03-13,3.0
+1369,Drew Jones,65.0,Female, South ,GROCERY,3,297.72,2025-01-10,3.0
+1464,Jamie Brown,,Female,East,ELECTRONICS,3,260.7,2025-02-10,2.0
+1503,Jordan Walker,53.0,Female,West,clothing,1,231.09,2025-07-06,1.0
+1024,Morgan Lee,52.0,Female,west,Electronics,3,100.51,2025-11-21,2.0
+1237,Morgan Garcia,40.0,Female,south, Clothing ,1,434.78,2025-10-24,2.0
+1427,Skyler Williams,48.0,Female,South,grocery,2,457.15,2025-12-22,
+1456,Drew Williams,,Female,north,Toys,2,347.92,2025-03-13,3.0
+1409,Alex Johnson,30.0,Male,west,FURNITURE,1,268.55,2025-07-11,3.0
+1477,Avery Garcia,,Male,East,GROCERY,5,349.88,2025-03-30,
+1577,Morgan Lee,35.0,Female,South,Furniture,2,238.71,2025-01-14,
+1526,Jamie Jones,58.0,Female,NORTH,CLOTHING,3,214.14,2025-01-27,1.0
+1447,Jamie Walker,35.0,Female,WEST,clothing,3,485.12,2025-04-16,1.0
+1068,Reese Brown,37.0,Female,East, Furniture ,1,,2025-03-25,2.0
+1019,Quinn Martinez,60.0,Male,south, Grocery ,3,,2025-10-04,
+1117,Alex Martinez,,Male,EAST, Furniture ,2,,2025-11-04,3.0
+1414,Cameron Lee,54.0,Male, West ,electronics,3,52.89,2025-01-02,5.0
+1410,Cameron Walker,24.0,Male, North ,Grocery,1,322.95,2025-12-05,2.0
+1557,Sam Brown,36.0,Male,North, Furniture ,4,200.24,2025-02-21,2.0
+1201,Skyler Martinez,62.0,Female,WEST, Toys ,5,474.69,2025-12-09,2.0
+1017,Jordan Miller,44.0,Male,East,GROCERY,1,135.96,2025-05-02,
+1355,Morgan Garcia,41.0,Female,West,toys,3,314.26,2025-09-27,1.0
+1073,Skyler Lee,66.0,Female, South , Clothing ,3,253.83,2025-09-19,4.0
+1143,Morgan Walker,,Female,West, Grocery ,5,187.59,2025-07-13,
+1121,Jordan Davis,23.0,Male, South , Furniture ,4,180.81,2025-03-26,3.0
+1031,Quinn Rodriguez,60.0,Male, North , Furniture ,3,105.05,2025-11-16,5.0
+1372,Avery Brown,36.0,Female, North ,CLOTHING,5,432.73,2025-01-30,2.0
+1530,Riley Brown,23.0,Male,EAST,electronics,3,124.45,2025-05-04,2.0
+1078,Morgan Davis,58.0,Female, North ,toys,4,412.84,2025-03-09,4.0
+1090,Quinn Miller,50.0,Male,south,grocery,1,465.15,2025-10-01,2.0
+1014,Riley Martinez,63.0,Male,East,Furniture,1,,2025-08-04,5.0
+1181,Reese Lee,68.0,Female,SOUTH,clothing,1,213.01,2025-05-23,3.0
+1511,Alex Smith,35.0,Male, North ,toys,1,443.89,2025-04-11,1.0
+1547,Reese Jones,69.0,Male, East , Grocery ,3,366.06,2025-09-09,2.0
+1041,Skyler Garcia,,Male,South,clothing,4,448.27,2025-05-26,
+1295,Reese Lee,39.0,Male, West ,electronics,4,299.62,2025-01-25,
+1066,Jamie Miller,19.0,Male,North,grocery,3,138.82,2025-04-03,3.0
+1166,Jamie Jones,18.0,Female,South,Grocery,3,,2025-08-29,4.0
+1268,Avery Johnson,37.0,Female,WEST,FURNITURE,5,212.19,2025-01-16,5.0
+1252,Skyler Lee,20.0,Male,WEST,Furniture,1,427.55,2025-03-12,4.0
+1172,Avery Miller,35.0,Female,West,TOYS,2,308.16,2025-04-26,4.0
+1335,Quinn Johnson,60.0,Male,SOUTH, Electronics ,1,,2025-01-25,4.0
+1353,Jordan Miller,45.0,Female, East ,Electronics,4,322.57,2025-02-16,1.0
+1227,Morgan Smith,52.0,Female,West,grocery,2,9999.99,2025-08-06,3.0
+1129,Cameron Johnson,53.0,Male,north,GROCERY,2,24.18,2025-04-27,1.0
+1458,Avery Garcia,63.0,Female,west,electronics,3,134.88,2025-08-25,2.0
+1594,Jordan Davis,32.0,Male, West ,GROCERY,1,493.54,2025-10-04,4.0
+1308,Cameron Davis,42.0,Male,south, Electronics ,5,152.22,2025-02-15,
+1245,Drew Davis,25.0,Male, South , Furniture ,5,363.25,2025-10-20,4.0
+1305,Skyler Lee,49.0,Female,North,Electronics,5,403.86,2025-04-20,2.0
+1162,Avery Lee,21.0,Female,South,TOYS,3,493.42,2025-03-23,
+1249,Jordan Jones,,Female, West ,electronics,4,49.02,2025-01-23,5.0
+1132,Casey Walker,55.0,Male,west,GROCERY,5,329.45,2025-06-12,5.0
+1063,Reese Miller,41.0,Female,south,clothing,5,199.4,2025-05-18,4.0
+1130,Sam Davis,35.0,Female,East,furniture,4,328.6,2025-05-17,1.0
+1460,Taylor Davis,31.0,Female,south,clothing,3,20.34,2025-06-26,4.0
+1315,Jamie Jones,30.0,Female,EAST, Grocery ,4,246.12,2025-11-08,5.0
+1396,Jordan Garcia,26.0,Female,west, Furniture ,2,263.46,2025-02-04,2.0
+1472,Quinn Garcia,47.0,Male, West ,Furniture,4,281.0,2025-02-18,3.0
+1274,Morgan Davis,28.0,Male,North,Grocery,3,129.17,2025-11-04,4.0
+1550,Alex Garcia,55.0,Female,EAST,Furniture,2,423.94,2025-09-15,3.0
+1173,Quinn Brown,41.0,Female,EAST, Grocery ,3,378.51,2025-12-06,2.0
+1590,Taylor Smith,57.0,Female,SOUTH,TOYS,5,258.02,2025-06-27,
+1177,Casey Garcia,68.0,Female, South , Furniture ,3,280.31,2025-09-30,3.0
+1449,Jamie Smith,68.0,Male,SOUTH,furniture,2,163.23,2025-03-10,4.0
+1250,Quinn Garcia,23.0,Female, South ,Clothing,2,16.76,2025-03-11,5.0
+1204,Morgan Johnson,34.0,Male,East,Electronics,1,245.59,13/03/2025,3.0
+1489,Jordan Miller,66.0,Female, North ,GROCERY,5,228.29,2025-02-18,4.0
+1158,Taylor Davis,24.0,Female,West,toys,3,397.87,2025-08-11,
+1194,Alex Martinez,,Female,NORTH, Electronics ,4,157.28,2025-01-31,4.0
+1378,Jamie Garcia,59.0,Male,west,grocery,5,100.55,2025-02-22,1.0
+1595,Jamie Smith,42.0,Male, West , Clothing ,3,438.05,2025-12-16,1.0
+1339,Avery Johnson,54.0,Female,SOUTH, Toys ,4,221.38,2025-10-20,2.0
+1416,Taylor Williams,26.0,Male,north,Grocery,1,419.14,2025-01-23,1.0
+1390,Taylor Lee,19.0,Female,West,Furniture,3,306.29,2025-08-25,5.0
+1061,Morgan Rodriguez,31.0,Female, South , Clothing ,3,226.87,2025-06-21,5.0
+1179,Sam Lee,44.0,Male,west, Clothing ,5,430.87,2025-10-19,3.0
+1159,Drew Rodriguez,23.0,Female,North,furniture,1,34.07,2025-10-10,3.0
+1357,Drew Martinez,64.0,Male, West ,electronics,3,305.07,2025-09-12,
+1298,Casey Martinez,58.0,Female,South,TOYS,1,98.8,2025-11-10,4.0
+1583,Jamie Johnson,19.0,Female,WEST, Clothing ,1,80.98,2025-08-15,5.0
+1453,Morgan Rodriguez,20.0,Male,North, Grocery ,4,323.65,2025-12-25,2.0
+1296,Reese Lee,40.0,Female,south,furniture,5,495.67,2025-09-17,
+1433,Reese Rodriguez,,Female,south,Clothing,2,346.8,2025-04-03,5.0
+1153,Jamie Johnson,43.0,Male,North, Electronics ,5,192.54,2025-08-29,4.0
+1591,Avery Walker,48.0,Male,South,electronics,3,474.58,2025-01-04,1.0
+1124,Drew Jones,64.0,Male,south, Furniture ,5,99.07,2025-06-11,5.0
+1004,Jordan Rodriguez,57.0,Male,east,Toys,4,468.77,2025-08-05,3.0
+1500,Skyler Miller,68.0,Female, North ,grocery,2,475.58,2025-06-22,
+1223,Jamie Davis,48.0,Female,North, Furniture ,3,204.62,06/09/2025,2.0
+1282,Morgan Williams,18.0,Male,north,FURNITURE,2,122.58,2025-04-21,4.0
+1442,Morgan Johnson,20.0,Female,East,ELECTRONICS,4,221.31,2025-04-11,5.0
+1033,Riley Brown,68.0,Female,NORTH,grocery,1,495.45,2025-10-08,2.0
+1205,Skyler Smith,27.0,Female,WEST,Clothing,1,220.89,2025-01-20,4.0
+1168,Morgan Martinez,41.0,Male, East , Clothing ,4,256.3,2025-10-13,2.0
+1137,Sam Walker,51.0,Male, South ,GROCERY,2,72.55,2025-02-22,1.0
+1054,Drew Davis,59.0,Male,south,clothing,3,400.62,2025-04-08,4.0
+1389,Riley Johnson,62.0,Male,NORTH, Clothing ,3,59.86,2025-03-20,3.0
+1135,Avery Davis,45.0,Male, West ,FURNITURE,2,375.51,2025-08-26,1.0
+1312,Sam Garcia,29.0,Female,NORTH,grocery,5,487.42,2025-05-02,5.0
+1184,Morgan Brown,,Female,east,Electronics,4,353.37,2025-12-01,1.0
+1277,Reese Brown,43.0,Male,west,Electronics,4,436.69,2025-01-27,3.0
+1379,Drew Jones,23.0,Female, South , Toys ,3,189.82,2025-07-30,4.0
+1067,Jordan Miller,,Male,South, Toys ,3,447.4,2025-05-20,1.0
+1210,Casey Miller,32.0,Female, West ,Clothing,4,,2025-08-22,1.0
+1505,Drew Miller,65.0,Female, East ,Electronics,1,,2025-05-31,1.0
+1584,Alex Jones,67.0,Male, West , Clothing ,5,293.43,2025-09-20,5.0
+1513,Reese Smith,63.0,Female,SOUTH,ELECTRONICS,1,,2025-02-02,4.0
+1241,Casey Martinez,58.0,Male,north,Clothing,5,89.31,2025-08-26,4.0
+1029,Jamie Johnson,26.0,Female, West ,CLOTHING,5,49.42,2025-07-12,1.0
+1276,Reese Jones,33.0,Male,east, Toys ,4,79.22,2025-01-21,2.0
+1224,Casey Walker,53.0,Female,WEST, Furniture ,1,44.74,2025-04-04,5.0
+1281,Jamie Smith,25.0,Female,North,ELECTRONICS,5,424.59,2025-01-06,1.0
+1104,Drew Walker,64.0,Male,North,Grocery,5,,2025-02-05,4.0
+1021,Sam Martinez,51.0,Male, South ,clothing,5,140.58,2025-04-05,5.0
+1138,Riley Garcia,33.0,Female,SOUTH,GROCERY,3,163.48,2025-09-25,
+1567,Reese Martinez,44.0,Male,north, Grocery ,3,448.11,2025-02-07,4.0
+1331,Sam Rodriguez,22.0,Female,WEST,Furniture,4,,2025-01-24,5.0
+1113,Drew Brown,,Male,West,ELECTRONICS,5,436.9,2025-06-18,
+1531,Drew Rodriguez,58.0,Male,NORTH,clothing,1,45.8,2025-01-24,
+1206,Sam Williams,26.0,Male,WEST,furniture,5,165.7,2025-12-17,1.0
+1392,Jordan Johnson,36.0,Male, North ,GROCERY,4,204.06,2025-05-22,1.0
+1195,Quinn Johnson,29.0,Female,SOUTH,furniture,5,153.07,2025-04-28,5.0
+1323,Drew Brown,27.0,Female,North,furniture,3,383.83,2025-02-13,4.0
+1008,Drew Martinez,,Male,east, Grocery ,4,496.44,2025-09-30,5.0
+1240,Cameron Johnson,67.0,Male,West,electronics,5,39.22,2025-04-10,5.0
+1233,Alex Walker,26.0,Male,west,furniture,5,414.25,2025-02-25,3.0
+1538,Morgan Johnson,23.0,Female,EAST, Electronics ,2,8500.0,2025-12-14,3.0
+1160,Skyler Martinez,36.0,Male,East,Toys,3,217.4,2025-04-08,1.0
+1366,Drew Garcia,41.0,Female,east,Furniture,5,368.34,2025-06-29,3.0
+1293,Riley Walker,19.0,Female,west, Clothing ,3,182.81,2025-01-13,5.0
+1579,Jordan Lee,,Female,South,Toys,3,374.1,2025-02-18,2.0
+1025,Cameron Martinez,0.0,Female,south,clothing,5,192.42,2025-06-28,2.0
+1039,Casey Williams,33.0,Male,West,clothing,1,383.55,2025-06-09,3.0
+1285,Avery Miller,39.0,Male, East ,GROCERY,1,,2025-06-20,3.0
+1151,Riley Martinez,21.0,Female, East ,FURNITURE,3,269.28,2025-01-05,4.0
+1042,Sam Martinez,58.0,Male,NORTH,clothing,5,220.0,2025-05-24,3.0
+1420,Alex Lee,69.0,Male,east,clothing,4,111.49,2025-02-04,3.0
+1095,Taylor Brown,67.0,Male, South ,TOYS,2,300.94,2025-04-25,4.0
+1432,Jordan Martinez,64.0,Male,West, Furniture ,3,321.41,2025-09-30,1.0
+1438,Cameron Miller,50.0,Male,West,FURNITURE,4,191.75,2025-04-13,1.0
+1024,Morgan Lee,52.0,Female,west,Electronics,3,100.51,2025-11-21,2.0
+1013,Drew Davis,41.0,Female,WEST,Electronics,4,93.07,2025-08-28,3.0
+1578,Casey Davis,26.0,Male,West,toys,4,409.83,2025-02-02,1.0
+1399,Skyler Garcia,61.0,Female,EAST,electronics,4,410.63,2025-07-27,
+1161,Casey Johnson,22.0,Female, East ,electronics,1,350.67,2025-03-29,3.0
+1417,Morgan Johnson,59.0,Male,EAST,FURNITURE,2,77.19,2025-03-19,3.0
+1174,Skyler Walker,39.0,Male, South , Clothing ,1,422.02,2025-03-16,4.0
+1101,Riley Lee,57.0,Female, East ,Clothing,1,63.75,2025-03-17,5.0
+1228,Avery Miller,64.0,Female,north, Clothing ,3,103.07,2025-08-28,1.0
+1199,Alex Williams,19.0,Male,West,toys,1,7.4,2025-02-27,4.0
+1563,Reese Lee,18.0,Female,West,grocery,3,200.07,2025-06-23,5.0
+1016,Morgan Williams,23.0,Male,SOUTH,GROCERY,3,464.2,2025-02-10,2.0
+1485,Quinn Smith,36.0,Female,south,grocery,3,6.93,2025-09-18,1.0
+1189,Drew Rodriguez,,Male,WEST,electronics,5,103.9,2025-02-17,5.0
+1322,Reese Garcia,55.0,Female, East ,ELECTRONICS,4,103.0,2025-12-25,3.0
+1537,Drew Miller,44.0,Male,WEST, Electronics ,5,234.88,2025-05-06,1.0
+1491,Avery Rodriguez,58.0,Male,NORTH,electronics,4,384.99,2025-11-18,4.0
+1077,Quinn Brown,52.0,Male, East ,Electronics,2,209.64,2025-04-21,
+1233,Alex Walker,26.0,Male,west,furniture,5,414.25,2025-02-25,3.0
+1074,Alex Williams,53.0,Female,north, Furniture ,1,80.14,2025-08-14,1.0
+1236,Drew Martinez,23.0,Female,north,grocery,4,346.43,2025-09-03,3.0
+1301,Avery Martinez,45.0,Female,west,Furniture,3,300.24,2025-05-03,4.0
+1461,Quinn Miller,50.0,Male,NORTH,grocery,1,310.75,2025-03-03,3.0
+1514,Jordan Brown,56.0,Male,North,Electronics,5,,2025-02-07,1.0
+1318,Sam Rodriguez,20.0,Female,east,Clothing,5,8500.0,2025-12-01,4.0
+1445,Alex Brown,24.0,Female,South,TOYS,3,266.13,2025-01-13,5.0
+1259,Quinn Smith,,Male,East,grocery,2,494.6,2025-09-25,3.0
+1343,Sam Martinez,22.0,Female,EAST,Electronics,5,105.19,2025-08-29,5.0
+1429,Taylor Smith,38.0,Male,east,furniture,4,415.4,2025-09-03,1.0
+1423,Alex Smith,66.0,Male,north,FURNITURE,3,187.21,2025-03-05,5.0
+1373,Reese Jones,56.0,Female,north,clothing,1,363.04,2025-12-09,
+1222,Jordan Garcia,69.0,Female,South, Clothing ,1,38.15,2025-04-21,1.0
+1070,Casey Garcia,20.0,Female, North ,electronics,2,253.74,2025-12-26,2.0
+1015,Jamie Garcia,,Female,south, Grocery ,4,11.99,2025-07-14,2.0
+1248,Casey Jones,67.0,Female, West ,ELECTRONICS,2,418.59,2025-06-15,
+1356,Cameron Miller,26.0,Male,West, Grocery ,5,271.07,2025-05-14,3.0
+1527,Jamie Walker,67.0,Male,east,ELECTRONICS,1,282.39,2025-01-06,
+1509,Riley Garcia,30.0,Male,NORTH,Electronics,3,334.7,2025-09-04,4.0
+1203,Morgan Miller,33.0,Male, West ,FURNITURE,5,238.46,2025-03-22,1.0
+1332,Alex Williams,18.0,Female,EAST,Toys,1,360.58,2025-09-10,1.0
+1598,Jamie Davis,27.0,Male, South ,GROCERY,1,20.91,2025-06-24,5.0
+1193,Alex Johnson,69.0,Male,east,furniture,2,307.21,2025-04-07,3.0
+1382,Skyler Walker,29.0,Male,WEST, Furniture ,1,121.25,2025-03-13,1.0
+1321,Cameron Lee,62.0,Female,East,electronics,5,66.3,2025-10-11,5.0
+1559,Skyler Davis,47.0,Female,East, Electronics ,1,57.44,2025-12-15,4.0
+1310,Alex Johnson,53.0,Male,WEST,Toys,5,466.31,2025-03-09,
+1383,Riley Martinez,44.0,Female, West ,Toys,4,57.35,2025-08-10,
+1011,Jamie Jones,50.0,Male,EAST,CLOTHING,3,261.99,2025-05-25,1.0
+1457,Riley Walker,62.0,Female,EAST,furniture,5,17.39,2025-04-18,3.0
+1038,Cameron Garcia,,Male, East ,electronics,3,388.1,2025-04-30,1.0
+1400,Casey Garcia,54.0,Male, South ,furniture,3,251.81,2025-12-07,3.0
+1003,Morgan Lee,69.0,Male,east, Toys ,1,404.44,2025-08-22,4.0
+1026,Drew Williams,68.0,Female,East, Furniture ,4,195.66,2025-10-06,2.0
+1053,Reese Martinez,21.0,Male,NORTH,FURNITURE,3,386.24,2025-05-23,5.0
+1454,Riley Williams,48.0,Female,NORTH,Clothing,5,475.25,2025-09-05,4.0
+1403,Drew Martinez,60.0,Male,WEST, Electronics ,1,,2025-04-24,3.0
+1534,Quinn Davis,63.0,Female,South,toys,3,316.93,2025-03-10,2.0
+1328,Jamie Miller,25.0,Female, North ,clothing,1,347.46,2025-09-18,1.0
+1167,Casey Martinez,33.0,Male,West,Furniture,4,377.0,2025-04-21,2.0
+1346,Skyler Martinez,48.0,Male,south, Furniture ,4,287.93,2025-09-17,1.0
+1510,Alex Johnson,,Female,SOUTH, Clothing ,2,178.86,2025-01-14,
+1523,Cameron Johnson,,Male,NORTH,toys,5,118.03,2025-02-27,4.0
+1178,Skyler Walker,,Male,South,clothing,5,112.05,2025-07-19,5.0
+1544,Reese Walker,19.0,Female,North,furniture,3,432.15,2025-08-06,4.0
+1354,Alex Miller,50.0,Female,EAST,furniture,3,396.17,2025-11-13,2.0
+1118,Morgan Rodriguez,48.0,Male, East ,FURNITURE,2,465.17,2025-03-20,4.0
+1247,Drew Davis,66.0,Male, East ,FURNITURE,4,431.96,2025-10-16,
+1217,Reese Johnson,51.0,Male,west,Electronics,3,91.4,2025-06-10,4.0
+1364,Drew Johnson,65.0,Female,North,toys,2,298.18,2025-04-04,1.0
+1404,Jamie Johnson,,Male,north,toys,3,415.43,2025-12-03,5.0
+1345,Morgan Martinez,29.0,Male,NORTH, Grocery ,1,243.28,2025-03-05,1.0
+1600,Reese Davis,45.0,Female,EAST, Furniture ,2,436.01,2025-01-10,
+1384,Avery Garcia,39.0,Female,West,TOYS,4,172.46,2025-01-10,5.0
+1251,Jordan Davis,33.0,Male, West ,CLOTHING,4,32.86,2025-09-07,5.0
+1508,Jamie Lee,65.0,Male, West ,Toys,5,120.11,2025-06-28,5.0
+1440,Jamie Davis,32.0,Female, West ,TOYS,2,257.32,2025-05-01,4.0
+1466,Jamie Rodriguez,38.0,Male,NORTH,FURNITURE,2,201.05,2025-07-09,3.0
+1549,Reese Martinez,59.0,Male,East,clothing,5,333.97,2025-07-27,5.0
+1395,Jamie Smith,54.0,Female,north,CLOTHING,3,442.41,2025-07-31,3.0
+1055,Morgan Rodriguez,51.0,Male,west,FURNITURE,4,303.19,2025-11-07,2.0
+1459,Jamie Martinez,61.0,Male,east,TOYS,2,234.54,2025-05-07,2.0
+1348,Jordan Brown,62.0,Female,west,ELECTRONICS,2,205.12,2025-12-26,2.0
+1497,Sam Garcia,42.0,Male,EAST,electronics,3,48.92,2025-08-12,
+1115,Jamie Williams,64.0,Male, North ,CLOTHING,4,461.57,2025-03-14,3.0
+1375,Casey Johnson,25.0,Male,East,Furniture,1,187.28,2025-02-23,3.0
+1495,Taylor Martinez,26.0,Female,south,TOYS,5,151.22,2025-04-13,3.0
+1269,Morgan Johnson,,Male,North,electronics,2,186.46,2025-04-11,4.0
+1152,Alex Lee,38.0,Female,SOUTH,Clothing,4,387.07,2025-11-27,
+1180,Jordan Rodriguez,46.0,Female, East ,electronics,3,325.96,2025-12-02,2.0
+1155,Casey Johnson,29.0,Female,West,ELECTRONICS,1,483.27,2025-01-03,3.0
+1257,Reese Martinez,69.0,Female,North,Electronics,2,247.0,2025-08-16,5.0
+1418,Reese Martinez,44.0,Female, West ,TOYS,1,117.22,2025-02-09,5.0
+1446,Jordan Rodriguez,33.0,Female, South ,FURNITURE,1,190.76,2025-10-05,1.0
+1176,Jamie Smith,67.0,Male,South, Grocery ,1,,2025-06-15,3.0
+1030,Drew Rodriguez,32.0,Female,South, Toys ,5,17.48,2025-04-12,
+1127,Sam Brown,53.0,Male,South,toys,1,354.11,2025-03-02,3.0
+1430,Cameron Martinez,24.0,Female,North,clothing,3,317.49,2025-02-23,3.0
+1071,Skyler Williams,37.0,Male,west,Grocery,1,211.78,2025-02-17,3.0
+1473,Jordan Johnson,31.0,Male,west, Furniture ,5,376.75,2025-06-13,4.0
+1541,Quinn Walker,40.0,Male,east,furniture,4,359.73,2025-12-09,2.0
+1498,Jamie Davis,25.0,Male,East,GROCERY,1,206.39,2025-11-17,5.0
+1216,Jordan Rodriguez,58.0,Male,EAST,CLOTHING,1,147.3,2025-08-24,4.0
+1481,Sam Jones,,Female,north,FURNITURE,5,17.88,2025-08-29,1.0
+1231,Drew Johnson,42.0,Female, West ,toys,5,292.32,2025-06-23,3.0
+1197,Riley Davis,50.0,Female, East ,clothing,4,365.6,2025-08-14,3.0
+1267,Sam Brown,51.0,Female,north,furniture,3,135.34,2025-09-10,2.0
+1397,Drew Martinez,52.0,Male, West ,grocery,1,,2025-07-26,5.0
+1018,Quinn Smith,56.0,Male,SOUTH,CLOTHING,3,24.58,2025-01-30,1.0
+1335,Quinn Johnson,60.0,Male,SOUTH, Electronics ,1,,2025-01-25,4.0
+1028,Morgan Smith,69.0,Female,SOUTH,Furniture,2,167.32,2025-09-12,1.0
+1287,Taylor Smith,26.0,Female,NORTH,electronics,1,493.66,2025-01-26,4.0
+1278,Skyler Miller,38.0,Male, West , Clothing ,2,303.05,2025-10-11,2.0
+1120,Casey Davis,38.0,Female,WEST, Toys ,2,160.79,2025-04-09,3.0
+1229,Sam Davis,31.0,Female,East,furniture,4,288.95,2025-01-02,3.0
+1170,Sam Walker,,Male, West ,furniture,2,435.33,2025-10-05,2.0
+1148,Jamie Miller,54.0,Female, East ,Toys,5,315.34,2025-09-22,1.0
+1286,Skyler Jones,62.0,Female,SOUTH,Grocery,3,382.31,2025-12-30,
+1215,Alex Rodriguez,48.0,Female,NORTH, Grocery ,2,179.3,2025-09-17,3.0
+1419,Reese Williams,24.0,Male,North,Electronics,1,276.56,2025-12-25,2.0
+1580,Riley Jones,53.0,Female,South,electronics,3,173.98,2025-06-08,4.0
+1517,Drew Brown,51.0,Male,East,ELECTRONICS,1,102.75,2025-04-10,2.0
+1566,Riley Rodriguez,66.0,Male, East ,clothing,4,403.88,2025-04-11,1.0
+1107,Reese Garcia,31.0,Male,south, Toys ,1,,2025-01-10,1.0
+1351,Jamie Davis,32.0,Male,north,electronics,2,330.38,2025-05-05,5.0
+1558,Sam Garcia,49.0,Male,South,clothing,2,284.91,2025-04-29,
+1502,Jamie Lee,27.0,Male,west,FURNITURE,5,335.36,2025-12-21,1.0
+1260,Morgan Davis,44.0,Male,North,grocery,3,79.31,2025-12-11,4.0
+1043,Avery Rodriguez,68.0,Female,North,clothing,5,384.6,2025-05-08,5.0
+1164,Taylor Smith,28.0,Female,SOUTH,CLOTHING,4,50.93,2025-02-11,1.0
+1542,Skyler Miller,56.0,Male,WEST,Grocery,5,381.19,2025-12-17,3.0
+1171,Avery Brown,63.0,Female,West, Furniture ,3,316.33,2025-07-16,4.0
+1255,Taylor Williams,47.0,Female,WEST,clothing,3,215.99,2025-04-03,2.0
+1519,Quinn Smith,39.0,Female,west,FURNITURE,2,,2025-03-13,4.0
+1091,Skyler Johnson,30.0,Male, South ,Clothing,3,62.02,2025-03-18,3.0
+1313,Avery Williams,56.0,Female,West, Toys ,1,211.37,2025-01-17,3.0
+1307,Drew Jones,,Female,east,clothing,4,280.16,2025-10-22,3.0
+1036,Reese Williams,,Male,EAST, Toys ,3,268.25,2025-02-03,5.0
+1380,Jordan Rodriguez,49.0,Male,North,CLOTHING,1,472.35,2025-04-16,
+1476,Jordan Brown,69.0,Male,East, Clothing ,1,311.86,2025-04-14,1.0
+1344,Riley Davis,47.0,Female, West , Furniture ,5,272.02,2025-09-03,3.0
+1270,Jamie Smith,21.0,Male,West,Toys,4,263.11,21/09/2025,4.0
+1334,Jamie Lee,27.0,Male,North,TOYS,4,164.62,2025-02-05,3.0
+1119,Cameron Garcia,41.0,Male,North, Electronics ,4,474.01,2025-07-04,3.0
+1163,Skyler Williams,36.0,Male,EAST,electronics,3,231.9,2025-03-24,4.0
+1441,Jordan Lee,55.0,Male,SOUTH,Toys,2,256.06,2025-11-02,4.0
+1533,Drew Jones,54.0,Male, North ,Electronics,4,444.44,2025-07-02,2.0
+1341,Drew Johnson,42.0,Female,NORTH,Grocery,3,498.85,2025-04-19,4.0
+1007,Drew Martinez,44.0,Male, South ,grocery,2,358.23,2025-04-13,4.0
+1306,Reese Garcia,30.0,Male,south,clothing,4,127.4,2025-05-10,5.0
+1512,Quinn Lee,42.0,Male, North , Grocery ,3,410.53,2025-10-21,2.0
+1543,Sam Lee,41.0,Female, West ,ELECTRONICS,1,289.56,2025-04-25,1.0
+1292,Jordan Smith,43.0,Male, East ,grocery,5,379.26,2025-08-22,3.0
+1175,Sam Johnson,64.0,Female,west,TOYS,3,435.18,2025-06-19,4.0
+1525,Cameron Johnson,45.0,Female,SOUTH,clothing,4,287.75,2025-04-19,5.0
+1100,Casey Walker,19.0,Male,WEST,CLOTHING,4,333.15,2025-04-01,1.0
+1230,Reese Johnson,58.0,Male, North , Toys ,1,251.51,2025-06-14,1.0
+1265,Quinn Walker,62.0,Female,North, Grocery ,4,334.28,2025-07-17,3.0
+1586,Avery Davis,30.0,Female,EAST, Clothing ,3,370.89,2025-07-31,2.0
+1560,Drew Garcia,,Male,south, Grocery ,1,116.76,2025-02-08,5.0
+1522,Riley Jones,,Male, West ,Clothing,5,480.0,2025-01-29,
+1218,Morgan Johnson,40.0,Female, North ,Grocery,5,383.22,2025-03-10,1.0
+1548,Casey Smith,37.0,Female, South ,toys,5,400.38,2025-09-17,5.0
+1405,Riley Walker,24.0,Male,North,clothing,5,142.21,2025-10-24,
+1388,Reese Walker,22.0,Male,NORTH, Furniture ,1,402.34,2025-09-13,4.0
+1370,Drew Lee,69.0,Female,WEST,Electronics,4,172.6,2025-01-22,3.0
+1099,Casey Johnson,45.0,Female, North ,Electronics,2,132.99,2025-10-16,5.0
+1190,Riley Brown,65.0,Female,South,toys,2,,2025-06-19,5.0
+1333,Avery Rodriguez,66.0,Female, West , Clothing ,4,,2025-03-26,5.0
+1304,Casey Miller,34.0,Male, West ,Clothing,1,,2025-08-07,3.0
+1261,Riley Johnson,59.0,Female,South, Grocery ,3,416.2,2025-02-15,
+1145,Jamie Garcia,27.0,Male, West ,Furniture,2,196.03,2025-01-26,2.0
+1561,Alex Johnson,38.0,Female, West ,electronics,3,421.14,2025-08-20,1.0
+1439,Jamie Rodriguez,27.0,Male,NORTH, Toys ,2,11.14,2025-01-28,2.0
+1187,Riley Jones,47.0,Female,south, Furniture ,1,444.57,2025-05-23,2.0
+1284,Taylor Williams,,Female, West ,ELECTRONICS,3,9.27,2025-03-05,3.0
+1012,Sam Walker,58.0,Female,NORTH,GROCERY,4,268.96,2025-10-10,3.0
+1490,Casey Miller,22.0,Male,NORTH, Furniture ,5,204.17,2025-02-11,2.0
+1398,Morgan Brown,55.0,Female,east,TOYS,5,109.81,2025-02-26,4.0
+1182,Taylor Lee,32.0,Female,South,ELECTRONICS,2,98.11,2025-11-16,5.0
+1564,Reese Davis,49.0,Male,North,Furniture,2,126.76,2025-01-13,
+1128,Cameron Johnson,22.0,Male,West,TOYS,3,38.24,2025-11-19,2.0
+1518,Alex Rodriguez,37.0,Male,West,TOYS,1,431.14,2025-07-26,2.0
+1058,Jamie Miller,,Female,WEST,electronics,5,141.58,2025-08-08,2.0
+1034,Quinn Jones,56.0,Male,SOUTH,ELECTRONICS,4,464.62,2025-12-13,3.0
+1238,Avery Martinez,51.0,Male,EAST,toys,3,187.94,2025-04-09,3.0
+1283,Quinn Williams,33.0,Male,south,Toys,3,79.55,2025-08-06,2.0
+1075,Reese Smith,,Male,north,Grocery,4,179.21,2025-11-29,1.0
+1363,Reese Johnson,30.0,Male,SOUTH, Electronics ,4,49.75,2025-10-05,1.0
+1244,Casey Miller,40.0,Female, South , Grocery ,2,147.59,2025-05-02,4.0
+1092,Morgan Rodriguez,62.0,Male,SOUTH,clothing,4,284.11,2025-12-23,4.0
+1093,Morgan Garcia,41.0,Female,West,Furniture,1,361.92,2025-03-06,1.0
+1431,Skyler Walker,47.0,Female,WEST,Clothing,3,311.97,2025-11-08,2.0
+1338,Avery Rodriguez,23.0,Male,North, Electronics ,3,333.85,2025-01-28,5.0
+1574,Jamie Martinez,38.0,Male,WEST,clothing,2,238.58,2025-08-18,1.0
+1280,Reese Lee,39.0,Male,SOUTH,FURNITURE,1,348.46,2025-05-18,
+1157,Jordan Brown,35.0,Female,West,furniture,4,455.35,2025-02-01,1.0
+1302,Drew Johnson,31.0,Female,WEST,CLOTHING,5,397.17,2025-01-01,2.0
+1540,Riley Lee,,Male, North ,TOYS,3,103.2,2025-02-21,
+1086,Jordan Johnson,20.0,Male,south,CLOTHING,1,89.14,2025-10-07,1.0
+1191,Alex Walker,33.0,Female,NORTH, Electronics ,1,486.17,2025-11-26,1.0
+1040,Jamie Rodriguez,20.0,Female,north,electronics,4,422.91,2025-03-27,3.0
+1112,Cameron Williams,36.0,Female,West,FURNITURE,5,230.4,2025-06-30,4.0
+1592,Cameron Garcia,63.0,Male,east,Clothing,2,193.75,2025-12-19,3.0
+1474,Skyler Johnson,57.0,Male,NORTH, Toys ,5,414.25,2025-12-15,2.0
+1253,Taylor Garcia,20.0,Male,West, Electronics ,1,121.18,2025-04-11,1.0
+1311,Morgan Garcia,35.0,Male,north, Grocery ,2,342.54,2025-06-26,
+1005,Sam Johnson,51.0,Male,SOUTH,Furniture,5,305.23,2025-06-20,1.0
+1570,Drew Miller,28.0,Male, East ,Clothing,4,236.3,2025-03-11,1.0
+1105,Taylor Martinez,49.0,Male,NORTH,furniture,5,165.02,2025-10-29,3.0
+1480,Skyler Jones,44.0,Female,west,Furniture,4,463.46,2025-04-28,1.0
+1234,Sam Davis,47.0,Female,EAST,Electronics,4,73.6,2025-02-28,2.0
+1165,Jordan Miller,46.0,Female, South , Electronics ,3,283.19,2025-04-02,1.0
+1106,Taylor Rodriguez,52.0,Male, North , Clothing ,3,295.88,2025-08-25,5.0
+1342,Skyler Walker,,Female,NORTH,clothing,2,84.39,2025-12-27,4.0
+1242,Taylor Martinez,44.0,Female, South ,CLOTHING,3,39.22,2025-03-01,2.0
+1186,Casey Davis,-5.0,Female,East, Toys ,3,51.32,2025-11-07,4.0
+1426,Skyler Martinez,69.0,Female,west,Toys,1,79.74,2025-10-16,3.0
+1254,Jamie Williams,,Female,South,CLOTHING,2,276.4,2025-07-17,3.0
+1263,Casey Brown,20.0,Male,north,furniture,2,241.44,2025-03-27,5.0
+1209,Skyler Johnson,18.0,Female,East, Grocery ,3,301.09,2025-04-17,4.0
+1582,Reese Miller,35.0,Male, North , Furniture ,2,427.56,2025-05-09,4.0
+1436,Morgan Williams,45.0,Female,East,FURNITURE,1,294.87,2025-01-05,5.0
+1083,Riley Martinez,38.0,Male,North,CLOTHING,2,419.88,2025-03-28,2.0
+1575,Cameron Lee,57.0,Female,north,Toys,3,293.09,2025-02-19,5.0
+1072,Taylor Jones,23.0,Male,North,grocery,1,132.4,2025-09-15,3.0
+1448,Drew Davis,52.0,Male,SOUTH,grocery,2,90.6,2025-09-11,4.0
+1290,Quinn Johnson,44.0,Male, West , Electronics ,5,,2025-10-29,2.0
+1088,Cameron Garcia,30.0,Male,north, Electronics ,5,294.16,2025-06-13,4.0
+1065,Avery Davis,30.0,Female,south, Furniture ,3,440.31,2025-05-16,
+1271,Cameron Smith,64.0,Male,WEST,ELECTRONICS,1,233.8,2025-07-04,2.0
+1094,Sam Jones,18.0,Female,East,clothing,2,34.13,2025-06-18,2.0
+1496,Casey Miller,53.0,Female,EAST,GROCERY,3,457.09,2025-10-20,4.0
+1275,Jamie Rodriguez,68.0,Female,west,CLOTHING,4,185.7,2025-07-25,3.0
+1214,Quinn Martinez,59.0,Female,east,TOYS,3,94.45,2025-05-01,2.0
+1144,Sam Miller,47.0,Male, South , Grocery ,3,131.0,2025-12-18,4.0
+1450,Alex Davis,61.0,Male,South, Grocery ,3,150.51,2025-02-20,1.0
+1545,Cameron Johnson,28.0,Female,west,ELECTRONICS,1,149.07,2025-03-05,2.0
+1154,Casey Miller,65.0,Male,NORTH,FURNITURE,2,295.82,2025-05-04,4.0
+1102,Morgan Rodriguez,38.0,Female,north, Electronics ,2,468.84,2025-11-20,2.0
+1596,Riley Brown,28.0,Female,East,Clothing,3,87.1,2025-07-01,2.0
+1452,Taylor Lee,18.0,Female,south,ELECTRONICS,2,252.14,2025-10-22,3.0
+1411,Alex Davis,58.0,Female,EAST,ELECTRONICS,2,233.99,06/11/2025,4.0
+1319,Taylor Brown,43.0,Female,East, Clothing ,1,38.35,2025-06-20,1.0
+1377,Jordan Walker,46.0,Male, East ,GROCERY,4,75.79,2025-02-22,2.0
+1309,Taylor Brown,62.0,Male,East,ELECTRONICS,1,168.24,2025-05-25,
+1482,Reese Williams,18.0,Male,North, Clothing ,2,418.92,2025-11-24,5.0
+1401,Alex Brown,33.0,Male,West,toys,2,21.77,2025-07-16,1.0
+1006,Jamie Walker,64.0,Male, West ,Clothing,1,356.63,2025-03-31,2.0
+1045,Drew Martinez,63.0,Female,EAST,Electronics,5,157.69,2025-08-05,
+1114,Reese Miller,62.0,Female, West ,Toys,2,243.78,2025-08-14,5.0
+1391,Quinn Davis,56.0,Male,West, Clothing ,4,479.75,2025-10-05,4.0
+1221,Skyler Brown,67.0,Male,west, Furniture ,1,21.13,2025-04-13,1.0
+1141,Taylor Garcia,45.0,Male,south, Grocery ,2,151.95,2025-04-26,2.0
+1350,Alex Johnson,18.0,Female,west,FURNITURE,1,294.67,2025-09-05,1.0
+1358,Quinn Martinez,,Female, East ,TOYS,4,55.09,2025-01-02,3.0
+1211,Quinn Rodriguez,21.0,Male, West , Toys ,2,497.53,2025-01-22,2.0
+1134,Morgan Jones,59.0,Female, North , Electronics ,5,475.18,2025-05-30,3.0
+1262,Sam Martinez,34.0,Female,WEST,GROCERY,4,30.62,2025-06-05,2.0
+1279,Drew Lee,29.0,Male,east,toys,1,71.22,2025-01-15,4.0
+1387,Alex Rodriguez,60.0,Male,SOUTH,Furniture,2,387.39,2025-06-27,4.0
+1080,Jamie Martinez,63.0,Male,North,grocery,4,485.04,2025-08-20,3.0
+1599,Cameron Walker,42.0,Male,South,clothing,5,199.68,2025-02-18,4.0
+1412,Jordan Davis,25.0,Female,SOUTH,Toys,5,212.78,2025-06-02,4.0
+1116,Morgan Lee,33.0,Female,west,GROCERY,2,48.44,2025-02-25,4.0
+1510,Alex Johnson,,Female,SOUTH, Clothing ,2,178.86,2025-01-14,
+1516,Morgan Williams,63.0,Male,SOUTH,TOYS,3,249.66,2025-04-23,1.0
+1374,Jamie Brown,60.0,Female,EAST,grocery,2,262.28,2025-09-23,1.0
+1207,Taylor Johnson,36.0,Male,east,toys,1,263.25,2025-09-15,3.0
+1381,Sam Miller,33.0,Female,South, Toys ,3,255.05,2025-04-17,1.0
+1569,Drew Jones,21.0,Male, East ,FURNITURE,3,289.54,2025-02-28,1.0
+1185,Alex Martinez,,Female,South,Furniture,5,106.16,2025-03-06,3.0
+1463,Taylor Walker,27.0,Male,WEST,TOYS,4,374.63,2025-03-28,3.0
+1359,Jamie Garcia,69.0,Female, South ,electronics,1,140.21,2025-01-14,3.0
+1515,Jamie Jones,51.0,Male, South ,clothing,2,139.21,2025-10-23,3.0
+1468,Morgan Walker,,Female,North, Clothing ,3,54.48,2025-02-06,5.0
+1347,Skyler Walker,53.0,Male,NORTH,Furniture,1,29.29,2025-07-24,3.0
+1340,Jamie Walker,50.0,Male, South ,TOYS,3,379.28,2025-08-09,1.0
+1424,Sam Smith,,Male,west,Clothing,2,314.95,2025-09-13,
+1243,Morgan Williams,66.0,Female,North,toys,3,365.3,2025-12-02,4.0
+1421,Casey Davis,31.0,Female,east,GROCERY,1,85.79,2025-08-17,4.0
+1150,Taylor Smith,48.0,Male, North ,Electronics,5,175.96,2025-11-14,4.0
+1010,Reese Garcia,68.0,Female,North,toys,4,85.61,2025-01-31,4.0
+1294,Cameron Johnson,35.0,Male, South ,Clothing,2,10.41,2025-09-26,2.0
+1329,Drew Davis,19.0,Male,east,CLOTHING,4,317.66,2025-01-29,3.0
+1046,Morgan Martinez,69.0,Female,WEST,TOYS,3,464.97,2025-06-23,2.0
+1568,Avery Smith,42.0,Male,NORTH,Electronics,1,39.71,2025-02-04,4.0
+1506,Taylor Martinez,62.0,Male,west,toys,3,76.36,2025-04-09,1.0
+1553,Casey Williams,50.0,Female,West,Toys,5,407.89,2025-03-07,1.0
+1023,Alex Walker,67.0,Male,North,Clothing,2,,2025-04-26,1.0
+1037,Morgan Johnson,18.0,Female,East,toys,3,160.72,2025-08-01,3.0
+1049,Taylor Rodriguez,34.0,Female,west,Electronics,5,386.19,2025-03-05,3.0
+1299,Avery Martinez,42.0,Female,North,GROCERY,2,66.34,2025-04-19,4.0
+1465,Riley Miller,45.0,Male,north,clothing,4,303.95,2025-02-18,5.0
+1291,Jordan Lee,32.0,Female,East,Grocery,3,298.11,2025-05-29,2.0
+1416,Taylor Williams,26.0,Male,north,Grocery,1,419.14,2025-01-23,1.0
+1314,Casey Jones,35.0,Female,east, Clothing ,3,271.03,2025-01-26,
+1422,Quinn Smith,18.0,Male,WEST, Furniture ,1,283.84,2025-05-09,4.0
+1146,Reese Brown,69.0,Male,south,grocery,5,102.49,2025-10-25,5.0
+1123,Avery Johnson,46.0,Female,North,Grocery,4,211.0,2025-10-20,4.0
+1520,Morgan Martinez,44.0,Female,south, Toys ,1,451.56,2025-01-16,5.0
+1493,Avery Davis,52.0,Male,south, Clothing ,2,-50.0,2025-04-19,
+1362,Reese Johnson,31.0,Male,south,Furniture,5,341.13,2025-12-09,1.0
+1337,Avery Johnson,25.0,Female,East,grocery,3,,17/07/2025,2.0
+1136,Casey Smith,69.0,Male,West,electronics,2,438.75,2025-03-08,4.0
+1524,Taylor Davis,56.0,Female,east, Electronics ,2,466.25,2025-09-12,
+1316,Drew Brown,,Male,south,Toys,1,58.11,2025-01-21,3.0
+1198,Drew Lee,51.0,Female,east,TOYS,1,26.37,2025-04-05,4.0
+1501,Reese Rodriguez,31.0,Male,east,ELECTRONICS,1,208.55,2025-02-14,5.0
+1258,Skyler Johnson,41.0,Female,south, Electronics ,1,252.83,2025-09-09,5.0
+1140,Alex Smith,39.0,Male, South ,grocery,5,270.9,2025-06-13,5.0
+1368,Sam Rodriguez,49.0,Female, West ,clothing,2,298.76,2025-03-05,
+1589,Casey Williams,42.0,Female,West, Furniture ,1,131.29,2025-03-28,5.0
+1555,Skyler Smith,50.0,Male,South,GROCERY,2,229.17,2025-06-01,4.0
+1108,Drew Brown,30.0,Male,east,CLOTHING,4,224.11,2025-10-13,1.0
+1009,Jamie Johnson,32.0,Male,south,FURNITURE,4,174.06,2025-01-26,3.0
+1098,Skyler Johnson,53.0,Female,WEST, Clothing ,3,258.56,2025-12-02,3.0
+1597,Sam Rodriguez,68.0,Female,SOUTH,CLOTHING,3,,2025-11-11,5.0
+1349,Drew Davis,43.0,Female, South , Electronics ,5,293.57,2025-06-24,5.0
+1330,Jordan Brown,65.0,Male,south, Toys ,4,379.89,2025-08-08,3.0
+1192,Skyler Williams,45.0,Male,SOUTH,Furniture,1,,2025-01-18,3.0
+1521,Cameron Lee,22.0,Male,south,TOYS,4,439.35,2025-01-02,1.0
+1235,Sam Walker,34.0,Female, North ,grocery,1,217.05,2025-10-06,4.0
+1022,Cameron Jones,46.0,Female, West ,Electronics,2,21.24,2025-04-17,5.0
+1483,Skyler Davis,19.0,Male, East ,FURNITURE,4,42.99,2025-12-12,5.0
+1059,Alex Johnson,46.0,Female,South,Clothing,2,210.02,2025-08-22,3.0
+1428,Casey Lee,48.0,Female,West,TOYS,3,451.73,2025-08-04,4.0
+1406,Alex Lee,64.0,Female, West ,Clothing,5,31.4,2025-12-01,1.0
+1273,Reese Smith,41.0,Male,west,FURNITURE,5,156.21,2025-07-28,5.0
+1376,Skyler Johnson,34.0,Female,south,GROCERY,4,29.94,2025-11-12,5.0
+1289,Quinn Miller,23.0,Male,East, Electronics ,1,375.3,2025-04-10,4.0
+1096,Cameron Davis,44.0,Female, North ,furniture,4,408.87,2025-08-23,1.0
+1111,Jordan Garcia,45.0,Male,NORTH,grocery,2,499.88,12/11/2025,3.0
+1479,Riley Davis,66.0,Male,West,GROCERY,2,65.53,2025-09-19,4.0
+1079,Jordan Miller,18.0,Female,north,clothing,3,132.08,2025-07-30,
+1492,Jamie Davis,64.0,Male,East,FURNITURE,1,447.1,2025-07-23,3.0
+1330,Jordan Brown,65.0,Male,south, Toys ,4,379.89,2025-08-08,3.0
+1444,Alex Williams,48.0,Male, South , Clothing ,1,,2025-10-24,1.0
+1047,Reese Jones,62.0,Male,West,FURNITURE,4,51.7,2025-02-11,4.0
+1365,Morgan Davis,46.0,Female,north, Electronics ,1,114.76,2025-10-25,2.0
+1297,Taylor Walker,46.0,Female,North,Clothing,3,132.52,2025-02-23,1.0
+1050,Avery Johnson,68.0,Male,north,furniture,4,51.17,2025-04-25,1.0
+1488,Sam Williams,-5.0,Female,NORTH,toys,5,87.17,2025-04-20,
+1225,Jamie Brown,31.0,Male,WEST,FURNITURE,3,135.05,2025-05-18,2.0
+1220,Jordan Jones,42.0,Male,west,grocery,5,460.03,2025-12-09,1.0
+1576,Riley Miller,24.0,Female, South , Furniture ,2,252.99,2025-06-03,3.0
+1202,Casey Walker,30.0,Male, North ,Toys,3,379.47,2025-12-14,5.0
+1202,Casey Walker,30.0,Male, North ,Toys,3,379.47,2025-12-14,5.0
+1549,Reese Martinez,59.0,Male,East,clothing,5,333.97,2025-07-27,5.0
+1064,Jordan Martinez,60.0,Male,east,ELECTRONICS,5,215.43,2025-01-24,2.0
+1246,Skyler Lee,19.0,Female,north,toys,3,37.87,2025-05-01,1.0
+1443,Reese Rodriguez,41.0,Male,west,Grocery,4,173.16,2025-07-16,3.0
+1536,Cameron Williams,,Female, North ,electronics,5,217.15,2025-10-06,
+1001,Jordan Martinez,63.0,Male,north,furniture,3,374.82,2025-08-15,5.0
+1188,Quinn Johnson,34.0,Male,south, Grocery ,1,383.28,2025-12-19,5.0
+1407,Cameron Brown,25.0,Male, South ,CLOTHING,2,470.47,2025-09-28,3.0
+1149,Reese Garcia,56.0,Male,South, Toys ,5,197.14,2025-02-05,2.0
+1027,Riley Garcia,,Male,North,ELECTRONICS,4,172.81,2025-06-13,5.0
+1462,Morgan Johnson,49.0,Female,west, Toys ,1,340.76,2025-06-10,3.0
+1060,Taylor Johnson,,Female,NORTH,Clothing,3,26.02,2025-05-18,5.0
+1327,Sam Martinez,34.0,Male,north,ELECTRONICS,3,38.97,2025-01-20,3.0
+1425,Reese Davis,46.0,Male,EAST,Furniture,3,456.54,2025-12-21,3.0
+1478,Drew Davis,39.0,Male,West, Grocery ,4,430.19,2025-05-10,2.0
+1044,Jordan Brown,43.0,Female,NORTH,GROCERY,3,404.17,2025-09-28,
+1529,Morgan Martinez,41.0,Male,North, Electronics ,3,147.83,2025-11-03,1.0
+1484,Avery Brown,59.0,Female,north, Clothing ,4,101.34,2025-07-25,2.0
+1219,Jamie Walker,62.0,Female,east, Toys ,4,250.66,2025-01-09,5.0
+1166,Jamie Jones,18.0,Female,South,Grocery,3,,2025-08-29,4.0
+1581,Avery Garcia,20.0,Male,East, Toys ,4,401.29,19/06/2025,4.0
+1486,Casey Garcia,45.0,Female,North,Electronics,4,225.4,2025-12-02,
+1126,Sam Garcia,27.0,Male,south,TOYS,5,130.39,2025-03-31,1.0
+1554,Taylor Lee,38.0,Male, South , Furniture ,5,373.57,2025-06-26,4.0
+1062,Cameron Garcia,66.0,Male,north,CLOTHING,3,136.28,2025-10-16,1.0
+1082,Riley Jones,56.0,Male,west, Toys ,1,483.96,2025-05-19,1.0
+1325,Skyler Lee,49.0,Female,West,GROCERY,4,450.64,2025-12-11,2.0
+1386,Cameron Walker,34.0,Male,NORTH,CLOTHING,2,194.75,2025-07-22,4.0
+1067,Jordan Miller,,Male,South, Toys ,3,447.4,2025-05-20,1.0
+1057,Jamie Garcia,29.0,Male,West,TOYS,3,53.45,2025-01-02,1.0
+1020,Taylor Davis,40.0,Male,SOUTH,FURNITURE,1,123.92,2025-10-02,4.0
+1587,Riley Williams,28.0,Female,East,Grocery,2,123.2,2025-07-19,5.0
+1087,Drew Rodriguez,65.0,Female, North ,Electronics,1,410.02,2025-06-12,2.0
+1317,Morgan Jones,43.0,Female,SOUTH,Furniture,1,122.17,2025-10-13,1.0
+1035,Jordan Garcia,51.0,Male,SOUTH,Electronics,5,254.59,2025-04-01,3.0
+1139,Morgan Martinez,58.0,Female, East ,GROCERY,4,187.33,2025-01-24,5.0
+1499,Jamie Jones,36.0,Male,WEST,ELECTRONICS,4,471.54,2025-04-21,
+1539,Cameron Johnson,18.0,Male,WEST,GROCERY,5,412.35,2025-04-29,
+1556,Avery Williams,34.0,Male,West,grocery,1,463.84,2025-07-14,4.0
+1097,Avery Jones,31.0,Female, West , Electronics ,2,38.43,2025-09-06,4.0
+1084,Casey Williams,59.0,Female,SOUTH,Clothing,3,75.34,2025-12-04,5.0
+1447,Jamie Walker,35.0,Female,WEST,clothing,3,485.12,2025-04-16,1.0
+1475,Skyler Brown,55.0,Male,south,CLOTHING,2,274.88,2025-03-30,4.0
+1367,Quinn Martinez,68.0,Male,South,furniture,4,414.58,2025-10-29,2.0
+1572,Skyler Lee,37.0,Female, North ,toys,2,226.4,2025-08-22,2.0
+1402,Jamie Walker,56.0,Male,SOUTH,toys,5,343.09,2025-10-05,2.0
+1393,Morgan Davis,37.0,Male, East , Furniture ,1,30.22,2025-04-04,2.0
+1573,Casey Garcia,36.0,Male,East,furniture,3,202.33,2025-01-12,3.0
+1272,Sam Williams,54.0,Female,WEST,GROCERY,1,166.81,2025-10-05,4.0
+1507,Taylor Brown,69.0,Male,east,Toys,1,309.03,2025-12-13,3.0
+1001,Jordan Martinez,63.0,Male,north,furniture,3,374.82,2025-08-15,5.0
+1435,Morgan Smith,39.0,Female,SOUTH, Clothing ,3,479.26,2025-08-11,2.0
+1562,Taylor Williams,39.0,Female,south,Electronics,2,201.29,2025-08-31,4.0
+1208,Alex Rodriguez,63.0,Male,south,toys,1,,2025-10-05,3.0
+1320,Reese Walker,41.0,Female, North , Electronics ,4,466.07,2025-04-24,3.0
+1133,Skyler Miller,40.0,Female,WEST,furniture,3,51.54,2025-11-30,3.0
+1051,Reese Williams,,Male,West,toys,1,329.83,01/06/2025,2.0
+1239,Reese Smith,34.0,Female,North,TOYS,5,286.03,2025-12-31,1.0
+1565,Jamie Davis,47.0,Female,East,FURNITURE,4,248.35,2025-01-13,4.0
+1451,Alex Smith,27.0,Female,North,GROCERY,2,273.94,2025-10-15,1.0
+1032,Riley Walker,56.0,Female, East ,Clothing,3,379.54,2025-09-16,2.0
+1122,Jordan Davis,32.0,Female, North ,toys,3,228.96,2025-08-07,4.0
+1212,Drew Miller,47.0,Male, West , Clothing ,3,43.98,2025-09-04,2.0
+1352,Sam Williams,62.0,Male, North ,Toys,2,361.51,2025-01-15,2.0
+1455,Riley Johnson,26.0,Male, East ,toys,1,146.18,2025-06-20,3.0
+1303,Reese Miller,29.0,Male,north,Furniture,3,377.77,2025-03-02,2.0
+1089,Drew Johnson,23.0,Male,east,CLOTHING,5,135.41,2025-05-23,5.0
+1326,Morgan Davis,20.0,Male,EAST, Furniture ,3,364.22,2025-02-22,2.0
+1324,Morgan Miller,25.0,Female,south,Furniture,3,52.98,2025-12-18,3.0
+1256,Skyler Rodriguez,21.0,Male,east,ELECTRONICS,4,398.79,2025-02-17,2.0
+1571,Quinn Jones,35.0,Male, East ,FURNITURE,2,309.07,2025-11-03,4.0
+1546,Jamie Garcia,68.0,Male,North,FURNITURE,2,441.4,2025-08-23,1.0
+1551,Morgan Garcia,66.0,Female,North,GROCERY,2,496.58,2025-07-22,3.0
+1360,Taylor Davis,62.0,Male,south,grocery,2,266.06,2025-07-05,1.0
+1052,Reese Smith,39.0,Male,west,electronics,1,21.92,2025-02-21,4.0
+1103,Morgan Brown,54.0,Female, West ,ELECTRONICS,2,447.89,2025-06-28,1.0
+1196,Drew Williams,48.0,Male, North ,electronics,2,24.56,2025-05-23,2.0
+1125,Reese Smith,63.0,Male,north,grocery,1,449.7,2025-02-20,4.0
+1405,Riley Walker,24.0,Male,North,clothing,5,142.21,2025-10-24,
+1288,Alex Jones,18.0,Female,EAST,clothing,1,27.22,2025-01-24,
+1048,Quinn Brown,,Female,east,FURNITURE,4,497.16,2025-07-28,3.0
+1588,Alex Jones,23.0,Female, West ,furniture,2,337.34,2025-06-29,3.0
+1434,Reese Lee,63.0,Male, East ,Clothing,2,13.16,2025-05-10,2.0
+1264,Quinn Johnson,,Female, South ,TOYS,4,443.74,2025-11-25,3.0
+1361,Jordan Walker,33.0,Female,north, Toys ,5,437.13,2025-08-17,1.0
+1076,Reese Brown,55.0,Male,south,furniture,3,285.07,2025-01-02,3.0
+1467,Taylor Davis,57.0,Female, South ,GROCERY,5,25.42,2025-05-14,4.0
+1300,Avery Davis,61.0,Male,North, Toys ,5,279.85,2025-03-09,2.0
+1535,Casey Smith,62.0,Female, West ,ELECTRONICS,5,262.88,2025-12-24,5.0
+1585,Skyler Walker,55.0,Male, East ,furniture,1,146.23,2025-09-23,1.0
+1494,Avery Brown,38.0,Female, West ,FURNITURE,3,66.58,2025-05-07,2.0
+1528,Jordan Walker,47.0,Male, South , Electronics ,1,174.59,2025-06-24,3.0
+1169,Skyler Brown,68.0,Female, South ,Toys,5,363.1,2025-10-27,2.0
